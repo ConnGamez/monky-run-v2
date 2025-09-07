@@ -1,0 +1,27 @@
+{
+    "image4": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8P8AAAAAAAAvIg8AAAAAAC8i8gAAAAAA8CIiDwAAAAAvIvIAAAAAAC8iDwAAAAAA8P8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "healImage"
+    },
+    "image1": {
+        "data": "hwQQABAAAAAAAMDMAAAAAADA3M0PAP8PAN/tzf3///3w/e/N7d/9/e/d3c3tv/3/793d3O3///7v/d/d/u/+/u/e3e3+7u/+7+7u7u7+v/3w7u7u7/6+/QD/vfvv7v77APDdzfDu7v4AAM8MAP///wAAAAAAAPD/AAAAAADv7v8AAAAAAP//Dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image2": {
+        "data": "hwQYABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMDMDAAAsPsPXFXEAADA9b/MVcUAAMBVVcVVxQAAzMxcxcVMAMBmZjzFTEQAbGbMXMXFTAA8w1VVxVXFADzD9c/LVcUAPDP8P8xVxcA2MzM2XEXMwGMzMzbDzMQAzDMzNjNbxQAAPMM8w7DMAADAzMwMAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage1"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage0"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
